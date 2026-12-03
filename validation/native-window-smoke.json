@@ -1,0 +1,8 @@
+{
+  "success": true,
+  "realSystemSettingsModified": false,
+  "hiddenHwnd30FramesMs": 19.7575,
+  "messageLoopAndD2DRenderTarget": true,
+  "mouseAndKeyboardChecks": 20,
+  "timingScope": "Hidden native HWND paint loop; not visible frame pacing or hardware latency"
+}

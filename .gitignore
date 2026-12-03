@@ -1,0 +1,15 @@
+/build/
+/dist/
+/installed/
+/validation/personal-defaults.json
+/validation/installed-*.json
+/validation/build-*.log
+/validation/win7-audit.json
+/validation/smoke-state/
+/validation/window-smoke-state/
+/validation/watchdog-test/
+/validation/graphics-*/
+/validation/ui-*/
+*.user
+*.writing
+studio-error.txt

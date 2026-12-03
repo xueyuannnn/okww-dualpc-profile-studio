@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "writesToRealSettings": false,
+  "pages": [
+    {
+      "page": 0,
+      "controls": 13,
+      "png": "ui-0.png"
+    },
+    {
+      "page": 1,
+      "controls": 9,
+      "png": "ui-1.png"
+    },
+    {
+      "page": 2,
+      "controls": 12,
+      "png": "ui-2.png"
+    },
+    {
+      "page": 3,
+      "controls": 10,
+      "png": "ui-3.png"
+    },
+    {
+      "page": 4,
+      "controls": 8,
+      "png": "ui-4.png"
+    }
+  ],
+  "interactionChecks": 10,
+  "detailChecks": 4,
+  "watchdogHandshakeAndConfirmedExit": true,
+  "watchdogTestWriteScope": "Isolated probe.txt only; no physical display change"
+}

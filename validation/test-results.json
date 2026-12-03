@@ -1,0 +1,248 @@
+{
+  "passed": 60,
+  "failed": 0,
+  "realSystemSettingsModified": false,
+  "nativeWriteScope": "Temporary files, fixture SQLite DB and dedicated HKCU Software/OKWWProfileStudio/Tests value only",
+  "tests": [
+    {
+      "name": "Scalar DLSS and HDR apply and restore exact game settings",
+      "passed": true
+    },
+    {
+      "name": "Legacy and scalar graphics coexist; unknown encodings are preserved",
+      "passed": true
+    },
+    {
+      "name": "Graphic settings changed after preview require a new preview",
+      "passed": true
+    },
+    {
+      "name": "NVIDIA filter skips unreadable or already disabled switches",
+      "passed": true
+    },
+    {
+      "name": "Enabled NVIDIA filter is backed up and restored in isolation",
+      "passed": true
+    },
+    {
+      "name": "Device draft source and recognition mode select the correct machine role",
+      "passed": true
+    },
+    {
+      "name": "Automatic audit preserves geometry and partial native device settings",
+      "passed": true
+    },
+    {
+      "name": "Manual capture synchronization respects inactive input calibration and dormant device fields",
+      "passed": true
+    },
+    {
+      "name": "Audit checks the recognition settings actually consumed by each source",
+      "passed": true
+    },
+    {
+      "name": "Automatic startup follows the current shortcut and ignores a legacy cached role",
+      "passed": true
+    },
+    {
+      "name": "Automatic game host leaves the controller configuration to the secondary PC",
+      "passed": true
+    },
+    {
+      "name": "SHA256 known vector",
+      "passed": true
+    },
+    {
+      "name": "Chinese Unicode path roundtrip",
+      "passed": true
+    },
+    {
+      "name": "Binary backup validation",
+      "passed": true
+    },
+    {
+      "name": "Apply restore and preserve history",
+      "passed": true
+    },
+    {
+      "name": "Active backup cannot be overwritten",
+      "passed": true
+    },
+    {
+      "name": "Failure rolls back previous changes",
+      "passed": true
+    },
+    {
+      "name": "External edits cause conflict without overwrite",
+      "passed": true
+    },
+    {
+      "name": "Corrupted backup fails closed",
+      "passed": true
+    },
+    {
+      "name": "Foreign computer backup rejected",
+      "passed": true
+    },
+    {
+      "name": "Recovery handles interrupted partial operation",
+      "passed": true
+    },
+    {
+      "name": "Unchanged settings produce no writes",
+      "passed": true
+    },
+    {
+      "name": "Protection must start before settings write",
+      "passed": true
+    },
+    {
+      "name": "Failed protection startup prevents mutations",
+      "passed": true
+    },
+    {
+      "name": "INI retains unrelated values and comments",
+      "passed": true
+    },
+    {
+      "name": "INI UTF16 LE encoding preserved",
+      "passed": true
+    },
+    {
+      "name": "Duplicate INI sections rejected",
+      "passed": true
+    },
+    {
+      "name": "Native sandbox file backup and exact restore",
+      "passed": true
+    },
+    {
+      "name": "Newly created file removed on restore",
+      "passed": true
+    },
+    {
+      "name": "Native isolated registry value restored",
+      "passed": true
+    },
+    {
+      "name": "Unapproved registry target rejected",
+      "passed": true
+    },
+    {
+      "name": "Legacy game JSON full roundtrip preserves other data",
+      "passed": true
+    },
+    {
+      "name": "New scalar schema recognized",
+      "passed": true
+    },
+    {
+      "name": "Unknown game schema refused before writes",
+      "passed": true
+    },
+    {
+      "name": "Invalid aspect ratio rejected",
+      "passed": true
+    },
+    {
+      "name": "Unknown FPS coding fails closed",
+      "passed": true
+    },
+    {
+      "name": "Game directory resolution avoids full disk scan",
+      "passed": true
+    },
+    {
+      "name": "Secondary plan does not modify game or display",
+      "passed": true
+    },
+    {
+      "name": "Native Windows settings read only",
+      "passed": true
+    },
+    {
+      "name": "DualPC sync preserves every box protocol and unknown keys",
+      "passed": true
+    },
+    {
+      "name": "Native installation wins over a checkout config and keeps its version",
+      "passed": true
+    },
+    {
+      "name": "Native active config and differing device draft sync and restore together",
+      "passed": true
+    },
+    {
+      "name": "Desktop and browser profiles preserve their capture and targets",
+      "passed": true
+    },
+    {
+      "name": "Stale preview is rejected before any journal or settings writes",
+      "passed": true
+    },
+    {
+      "name": "Unknown native draft and unsupported dimensions fail without touching files",
+      "passed": true
+    },
+    {
+      "name": "Native executable name is recognized and Profile Studio is excluded",
+      "passed": true
+    },
+    {
+      "name": "Running native instance blocks only its own profile before settings writes",
+      "passed": true
+    },
+    {
+      "name": "Preview excludes connection credentials",
+      "passed": true
+    },
+    {
+      "name": "One restore conflict does not block independent items",
+      "passed": true
+    },
+    {
+      "name": "SDR preview skips HDR that is already off without any writes",
+      "passed": true
+    },
+    {
+      "name": "Non HDR monitor and missing HDR output are normal no ops",
+      "passed": true
+    },
+    {
+      "name": "Unavailable HDR query is skipped and does not fail the rest of a plan",
+      "passed": true
+    },
+    {
+      "name": "Mixed mirrored outputs change only enabled HDR and restore original state",
+      "passed": true
+    },
+    {
+      "name": "Native preview with unmatched display does not require an HDR monitor",
+      "passed": true
+    },
+    {
+      "name": "Automatic profile chooses a reported 16 by 9 mode and retains high refresh",
+      "passed": true
+    },
+    {
+      "name": "Automatic ultrawide fallback uses only modes advertised by the display",
+      "passed": true
+    },
+    {
+      "name": "Automatic controller retains remote dimensions and avoids local display changes",
+      "passed": true
+    },
+    {
+      "name": "Automatic remote session and missing modes degrade without mandatory selections",
+      "passed": true
+    },
+    {
+      "name": "Automatic mirrored displays retain topology while SDR still handles each target",
+      "passed": true
+    },
+    {
+      "name": "Repeated restore is idempotent",
+      "passed": true
+    }
+  ]
+}
